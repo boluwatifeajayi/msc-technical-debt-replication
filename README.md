@@ -41,7 +41,7 @@ analysis scope artefacts detectable.
 
 The CSVs are included, so the analysis runs without re-collecting anything:
 
-    pip install pandas statsmodels matplotlib numpy
+    pip install -r requirements.txt
     python3 pipeline/statistical_analysis.py         # RQ1 and RQ2
     python3 pipeline/compute_spikes.py               # RQ3, with the artefact audit
     python3 pipeline/visualise_footprint.py --repo piggymetrics
